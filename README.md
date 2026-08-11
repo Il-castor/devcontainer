@@ -389,6 +389,8 @@ To fix found issues run `scripts/run_reuse_annotate.sh`.
 It is very simple to develop the development container.
 You can change files related to the container and then simply run the `scripts/*`.
 They are used by the CI, but especially the build and test scripts can be run also locally out of the box:
+
+> NOTE: when build for L4T device open this container and compile on l4t device. On x86_64 platform device there is an issue with qemu and python 3.12
 ````console
 $ ./scripts/build.sh --amd64 local
 [... build output..]
