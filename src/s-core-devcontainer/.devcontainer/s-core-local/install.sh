@@ -95,14 +95,14 @@ apt-get install -y sshpass="${sshpass_version}*"
 apt-get install -y pkg-config="${pkg_config_version}*" libcairo2-dev="${libcairo2_dev_version}*"
 
 # additional developer tools
-apt-get install -y gdb="${gdb_version}*"
+# apt-get install -y gdb="${gdb_version}*"
 
-apt-get install -y valgrind="1:${valgrind_version}*"
+# apt-get install -y valgrind="1:${valgrind_version}*"
 
-apt-get install -y ripgrep="${ripgrep_version}*"
+# apt-get install -y ripgrep="${ripgrep_version}*"
 
-# lcov - code coverage reporting for C/C++
-apt-get install -y lcov="${lcov_version}*"
+# # lcov - code coverage reporting for C/C++
+# apt-get install -y lcov="${lcov_version}*"
 
 # CodeQL
 apt-get install -y zstd
