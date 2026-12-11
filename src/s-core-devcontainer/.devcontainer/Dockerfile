@@ -12,7 +12,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # *******************************************************************************
 
-FROM buildpack-deps:noble-curl
+FROM whitesscott/l4t-jetpack:r39.2.1
 
 LABEL dev.containers.features="common"
 
